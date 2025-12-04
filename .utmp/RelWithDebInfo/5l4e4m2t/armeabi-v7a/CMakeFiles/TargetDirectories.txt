@@ -1,0 +1,5 @@
+C:/Users/Mostafa/Assignment1MH/.utmp/RelWithDebInfo/5l4e4m2t/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Mostafa/Assignment1MH/.utmp/RelWithDebInfo/5l4e4m2t/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+C:/Users/Mostafa/Assignment1MH/.utmp/RelWithDebInfo/5l4e4m2t/armeabi-v7a/GameActivity/CMakeFiles/game.dir
+C:/Users/Mostafa/Assignment1MH/.utmp/RelWithDebInfo/5l4e4m2t/armeabi-v7a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/Mostafa/Assignment1MH/.utmp/RelWithDebInfo/5l4e4m2t/armeabi-v7a/GameActivity/CMakeFiles/rebuild_cache.dir

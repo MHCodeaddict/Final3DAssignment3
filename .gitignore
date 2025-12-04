@@ -1,0 +1,30 @@
+﻿[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Visual Studio
+.vs/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# Unity cache
+sysinfo.txt
+
+# OS crap
+.DS_Store
+Thumbs.db
+
+# Crash Reports
+*.dmp
+*.stacktrace
